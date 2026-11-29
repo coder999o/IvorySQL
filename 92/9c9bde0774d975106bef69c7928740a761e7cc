@@ -1,0 +1,23 @@
+contrib/ivorysql_ora/sql/ora_sysview.sql
+  s_38bdd25747b8df::t_8e4d0f0bffd01a 222-233
+contrib/ivorysql_ora/expected/ora_sysview.out
+  s_38bdd25747b8df::t_7cdc06b2db57e7 438-475
+contrib/ivorysql_ora/src/sysview/sysview--1.0.sql
+  s_38bdd25747b8df::t_09d390571144c2 778-779,794-795,810-811
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "929c9bde0774d975106bef69c7928740a761e7cc",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
