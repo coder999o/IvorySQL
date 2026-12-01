@@ -1,0 +1,25 @@
+contrib/ivorysql_ora/sql/dbms_utility.sql
+  s_38bdd25747b8df::t_94884b925008c3 350,352-355,357-358,360,363-366,368
+  s_38bdd25747b8df::t_dce2c114ad58b5 351,356,359,361-362,367
+contrib/ivorysql_ora/src/builtin_packages/dbms_utility/dbms_utility.c
+  s_38bdd25747b8df::t_5634c8418a58da 31,515-517
+contrib/ivorysql_ora/expected/dbms_utility.out
+  s_38bdd25747b8df::t_511f97781b9036 336,338-341,343-344,346,348-352,354-362
+  s_38bdd25747b8df::t_d62875f3d4d497 337,342,345,347,353,363
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "db87deb1bb6a9eecaf67b972e0eff4edc5d135cb",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": null
+    }
+  }
+}
