@@ -1,0 +1,21 @@
+contrib/ivorysql_ora/sql/utl_raw.sql
+  s_38bdd25747b8df::t_01f0801f044e04 29
+contrib/ivorysql_ora/expected/utl_raw.out
+  s_38bdd25747b8df::t_01f0801f044e04 64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a9eca69e30362b198aa3ec12f90d733f631715a2",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": null
+    }
+  }
+}
