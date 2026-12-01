@@ -1,0 +1,32 @@
+contrib/ivorysql_ora/sql/ora_binary_double.sql
+  s_38bdd25747b8df::t_bb6aea3b06ffcc 282-308
+contrib/ivorysql_ora/expected/ora_binary_double.out
+  s_38bdd25747b8df::t_bb6aea3b06ffcc 784-837
+contrib/ivorysql_ora/sql/ora_binary_float.sql
+  s_38bdd25747b8df::t_bb6aea3b06ffcc 243-269
+contrib/ivorysql_ora/src/datatype/binary_float.c
+  s_38bdd25747b8df::t_0b1bbb5dd3191b 60-61,565
+  s_38bdd25747b8df::t_c1db6401fda067 3,7,9,486-494,514,516,642,698-699
+contrib/ivorysql_ora/expected/ora_binary_float.out
+  s_38bdd25747b8df::t_bb6aea3b06ffcc 706-759
+contrib/ivorysql_ora/src/datatype/binary_double.c
+  s_38bdd25747b8df::t_0b1bbb5dd3191b 61
+  s_38bdd25747b8df::t_c1db6401fda067 3,7,9,57-58,60,354-355
+  s_38bdd25747b8df::t_deccd2666fdbe2 74,76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "955e2a2cca8d6b501ef1cbe5baa14dbf1172cb3d",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": null
+    }
+  }
+}
