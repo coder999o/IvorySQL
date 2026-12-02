@@ -1,0 +1,52 @@
+src/backend/commands/packagecmds.c
+  s_38bdd25747b8df::t_4f51c3f46677b3 178-179
+  s_38bdd25747b8df::t_c91fa5c9bde150 201-202,204,206
+  s_38bdd25747b8df::t_426c250ceffe61 194-196
+  s_38bdd25747b8df::t_747b2985d305a9 66-68
+  s_38bdd25747b8df::t_024069dfb224bd 59,172-174,177,180,182-187,190-191,203,205,208-212
+  s_38bdd25747b8df::t_c83de7889a1110 91
+  s_38bdd25747b8df::t_73750595e10aee 199
+  s_38bdd25747b8df::t_078ebf383bb173 188-189,192-193,197-198,200
+  s_38bdd25747b8df::t_d14a0130eaa339 90,92-171,175-176,181,207,213-216
+src/backend/commands/alter.c
+  s_38bdd25747b8df::t_d14a0130eaa339 330-347
+src/include/oracle_parser/ora_parser_hook.h
+  s_38bdd25747b8df::t_c83de7889a1110 48-50
+  s_38bdd25747b8df::t_747b2985d305a9 47,51-52
+src/oracle_test/regress/sql/ora_package.sql
+  s_38bdd25747b8df::t_ec79a986bd22dd 6382,6384,6464-6465,6467-6468,6470,6472-6473,6475-6488
+  s_38bdd25747b8df::t_46d103fb5ba611 6445-6463
+  s_38bdd25747b8df::t_8c9a3ff204420a 6466,6469,6471,6474
+  s_38bdd25747b8df::t_10377959d4332d 6330-6381,6383,6385-6444,6489-6512
+src/include/commands/packagecmds.h
+  s_38bdd25747b8df::t_747b2985d305a9 35,47-48
+src/oracle_test/regress/expected/ora_package.out
+  s_38bdd25747b8df::t_34926f106406af 6517-6763
+src/backend/oracle_parser/liboracle_parser.c
+  s_38bdd25747b8df::t_747b2985d305a9 56,69,83,89,102-111,113-124,126-160,176,196-197,1529
+  s_38bdd25747b8df::t_25a0a4f83b8475 68
+  s_38bdd25747b8df::t_d14a0130eaa339 27
+  s_38bdd25747b8df::t_cfa3b43447f3fc 28,161,163-166,170-175,177-178,182,191-195
+  s_38bdd25747b8df::t_c83de7889a1110 70-71
+  s_38bdd25747b8df::t_024069dfb224bd 167-169,179-181,183-189
+  s_38bdd25747b8df::t_078ebf383bb173 67,162,1530-1534,1574
+  s_38bdd25747b8df::t_b71717f332cf08 38
+  s_38bdd25747b8df::t_c91fa5c9bde150 190
+  s_38bdd25747b8df::t_dfc8320e47a88c 112,125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "87bbab6ed3221f329d5d316fd35915c1fd5f2492",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
