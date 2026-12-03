@@ -1,0 +1,28 @@
+src/backend/commands/sequence.c
+  s_38bdd25747b8df::t_fd368967618ea3 760-762,765-766,1025-1027,1030-1031
+  s_38bdd25747b8df::t_326647d8f3c526 79,2266
+  s_38bdd25747b8df::t_dcb044c23ddf49 763,1028
+  s_38bdd25747b8df::t_16f1ff183de994 78,694,714,822-825,827,1055,1066,1069-1070,1226,1300,1458
+src/oracle_test/regress/sql/sequence.sql
+  s_38bdd25747b8df::t_5b891e6b95adfc 5-10
+  s_38bdd25747b8df::t_ed5a05b3319091 569-590,594-672
+  s_38bdd25747b8df::t_b0102fb20af7f1 591-593
+src/oracle_test/regress/expected/sequence.out
+  s_38bdd25747b8df::t_a53e2dfbbbc730 5-11,1164-1403
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "99e559ad23180207a5eb96194377db99ac3245bd",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
