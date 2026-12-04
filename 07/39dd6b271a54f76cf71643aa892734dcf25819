@@ -1,0 +1,26 @@
+contrib/ivorysql_ora/src/builtin_functions/datetime_datatype_functions.c
+  s_38bdd25747b8df::t_07edb7b651701a 854,882
+src/include/utils/formatting.h
+  s_38bdd25747b8df::t_07edb7b651701a 94-96
+contrib/ivorysql_ora/sql/ora_datetime_datatype_functions.sql
+  s_38bdd25747b8df::t_07edb7b651701a 38-48,50-57
+  s_38bdd25747b8df::t_68f724876da6f9 49
+contrib/ivorysql_ora/expected/ora_datetime_datatype_functions.out
+  s_38bdd25747b8df::t_6ce0c029e5bff6 78-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0739dd6b271a54f76cf71643aa892734dcf25819",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
