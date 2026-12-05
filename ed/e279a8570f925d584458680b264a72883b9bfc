@@ -1,0 +1,45 @@
+src/bin/psql/variables.c
+  s_38bdd25747b8df::t_e47cd2102c7676 15,222,230-231,233-237
+  s_38bdd25747b8df::t_946cc34db0a986 1072-1078,1080-1085
+  s_38bdd25747b8df::t_5c975c9b6a9145 1079
+src/oracle_test/regress/expected/ora_psql.out
+  s_38bdd25747b8df::t_9c87460447a2ec 1419-1491
+  s_38bdd25747b8df::t_93d584bb7fd5ee 1392-1418
+src/oracle_test/regress/sql/ora_psql.sql
+  s_38bdd25747b8df::t_31ff4d82c094dd 624-654
+  s_38bdd25747b8df::t_b89b240086bfce 700
+  s_38bdd25747b8df::t_20fb4f5f90a1b2 667
+  s_38bdd25747b8df::t_e025e5e34e4d9a 655-666,668-674,683-695,698-699,701-706,709-725
+  s_38bdd25747b8df::t_510243744b34ea 696-697
+  s_38bdd25747b8df::t_11f63cac168b32 675-677,680-682
+  s_38bdd25747b8df::t_394604197c57ca 707-708
+  s_fff9b5a3122737::t_73e2fd9fcbb870 678-679
+src/bin/psql/psqlplusscan.l
+  s_38bdd25747b8df::t_cebe1a9f55e19d 23,64,370,463,466,468-470,472,474,476-478
+  s_38bdd25747b8df::t_f7302019e543cc 266-270
+  s_38bdd25747b8df::t_0f0c1e5cab67bf 479
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ede279a8570f925d584458680b264a72883b9bfc",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    },
+    "s_fff9b5a3122737": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a241b6-e03f-7f81-a8dc-86a221a94ef2",
+        "model": "unknown"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
