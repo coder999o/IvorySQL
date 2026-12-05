@@ -1,0 +1,23 @@
+src/backend/parser/analyze.c
+  s_38bdd25747b8df::t_93cd7f16b6900a 4288,4325-4330,4347-4348,4352-4353,4355-4359,4361,4363,4368-4369,4371
+src/pl/plisql/src/expected/plisql_type_rowtype.out
+  s_38bdd25747b8df::t_5682b67e6fb5fb 3485-3641
+src/pl/plisql/src/sql/plisql_type_rowtype.sql
+  s_38bdd25747b8df::t_45e1655fc85bb4 2622-2710
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "14afb5e97cf4487ddfbb999f01d25abe9eb2bf57",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
