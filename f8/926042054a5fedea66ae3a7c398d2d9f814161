@@ -1,0 +1,23 @@
+contrib/ivorysql_ora/expected/dbms_session.out
+  s_38bdd25747b8df::t_40c845ed0aee6c 268-391
+contrib/ivorysql_ora/sql/dbms_session.sql
+  s_38bdd25747b8df::t_9e631c00f5afd1 159-257
+src/pl/plisql/src/pl_package.c
+  s_38bdd25747b8df::t_5779037f7d372c 3915-3918,3947-3955
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f8926042054a5fedea66ae3a7c398d2d9f814161",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
