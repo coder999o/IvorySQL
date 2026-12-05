@@ -1,0 +1,28 @@
+src/pl/plisql/src/sql/plisql_nested_subproc.sql
+  s_38bdd25747b8df::t_45fffcf660bcbd 3991-4134,4136-4171
+  s_38bdd25747b8df::t_31f1454ca71d3e 4135
+  s_38bdd25747b8df::t_17e1d5da5cea52 4172-4217
+src/pl/plisql/src/expected/plisql_nested_subproc.out
+  s_38bdd25747b8df::t_cb77decee52f79 4171-4417
+src/pl/plisql/src/pl_subproc_function.c
+  s_38bdd25747b8df::t_536e056530b780 116-117,129-130,1598,1601-1604,1609-1611,1667,2590-2591,2629,2949-2976,2978-2990,2995,3003,3033-3034
+  s_38bdd25747b8df::t_b1fe71608aaa1e 3035
+  s_38bdd25747b8df::t_ae4a7696d52f92 1605-1608
+  s_38bdd25747b8df::t_a1b682512158f8 2630,2977,2996,3029-3032
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bd92affa3c768920a038f49bb28597c352e0aee9",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
