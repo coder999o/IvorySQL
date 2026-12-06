@@ -76,6 +76,49 @@ SELECT OBJECT_NAME, OBJECT_TYPE, DETERMINISTIC, PARALLEL, AUTHID
 FROM ALL_PROCEDURES
 WHERE OBJECT_NAME = 'PROC_DEL_TB' OR OBJECT_NAME = 'FUNC_AUTHID';
 
+-- Standalone routines are identified by their schema, not their creating role.
+BEGIN;
+CREATE ROLE proc_schema_role NOLOGIN;
+CREATE ROLE proc_reader NOLOGIN;
+CREATE SCHEMA proc_schema_owner AUTHORIZATION proc_schema_role;
+CREATE SCHEMA "ProcMixed" AUTHORIZATION proc_schema_role;
+CREATE SCHEMA "CASEOWNER" AUTHORIZATION proc_schema_role;
+CREATE SCHEMA "caseowner" AUTHORIZATION proc_schema_role;
+CREATE FUNCTION proc_schema_owner.owner_probe() RETURN integer IS
+BEGIN RETURN 42; END;
+/
+CREATE FUNCTION "ProcMixed".owner_probe() RETURN integer IS
+BEGIN RETURN 7; END;
+/
+CREATE FUNCTION "CASEOWNER".owner_probe() RETURN integer IS
+BEGIN RETURN 8; END;
+/
+CREATE FUNCTION "caseowner".owner_probe() RETURN integer IS
+BEGIN RETURN 9; END;
+/
+CREATE PROCEDURE proc_schema_owner.owner_proc() IS
+BEGIN NULL; END;
+/
+REVOKE ALL ON FUNCTION proc_schema_owner.owner_probe() FROM PUBLIC;
+REVOKE ALL ON FUNCTION "ProcMixed".owner_probe() FROM PUBLIC;
+REVOKE ALL ON FUNCTION "CASEOWNER".owner_probe() FROM PUBLIC;
+REVOKE ALL ON FUNCTION "caseowner".owner_probe() FROM PUBLIC;
+GRANT EXECUTE ON FUNCTION proc_schema_owner.owner_probe() TO proc_reader;
+\pset format unaligned
+SELECT owner, object_name, object_type FROM sys.dba_procedures
+WHERE object_name IN ('OWNER_PROBE', 'OWNER_PROC') ORDER BY owner, object_name;
+SET ROLE proc_reader;
+SELECT count(*) AS visible_without_schema_usage FROM sys.all_procedures
+WHERE object_name = 'OWNER_PROBE';
+RESET ROLE;
+GRANT USAGE ON SCHEMA proc_schema_owner, "ProcMixed" TO proc_reader;
+SET ROLE proc_reader;
+SELECT owner, object_name, object_type FROM sys.all_procedures
+WHERE object_name = 'OWNER_PROBE' ORDER BY owner;
+RESET ROLE;
+\pset format aligned
+ROLLBACK;
+
 -- create a function with all-lowercase name
 CREATE OR REPLACE FUNCTION "func_quotes_lower"(ID INT)
 RETURN VARCHAR2 IS

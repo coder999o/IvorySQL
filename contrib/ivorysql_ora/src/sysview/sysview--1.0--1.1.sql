@@ -41,6 +41,78 @@ WHERE pg_catalog.has_schema_privilege(c.relnamespace, 'USAGE')
 END
 $$ LANGUAGE plpgsql;
 
+/* Preserve other view branches when updating the standalone routine owner. */
+DO $$
+DECLARE
+	view_oid oid;
+	view_definition text;
+	first_branch text;
+	old_owner constant text := 'pg_get_userbyid(p.proowner)';
+	new_owner constant text := '(SELECT n.nspname FROM pg_catalog.pg_namespace n WHERE n.oid = p.pronamespace)';
+	old_prefix constant text := ' SELECT sys.ora_case_trans(pg_get_userbyid(p.proowner)::';
+	new_prefix constant text := ' SELECT sys.ora_case_trans(n.nspname::';
+	old_search_path text := pg_catalog.current_setting('search_path');
+	old_length_semantics text := pg_catalog.current_setting('nls_length_semantics');
+	old_compatible_mode text := pg_catalog.current_setting('ivorysql.compatible_mode');
+	owner_type oid;
+	view_options text;
+	owner_position integer;
+	union_position integer;
+BEGIN
+	/* Deparse and execute in the same PostgreSQL syntax in both listener modes. */
+	PERFORM pg_catalog.set_config('ivorysql.compatible_mode', 'pg', true);
+	PERFORM pg_catalog.set_config('search_path', 'pg_catalog', true);
+	FOREACH view_oid IN ARRAY ARRAY['sys.dba_procedures'::pg_catalog.regclass::oid,
+	                                'sys.all_procedures'::pg_catalog.regclass::oid]
+	LOOP
+		SELECT a.atttypid INTO STRICT owner_type
+		FROM pg_catalog.pg_attribute a
+		WHERE a.attrelid = view_oid AND a.attname = 'owner' AND NOT a.attisdropped;
+		IF owner_type = 'sys.oravarcharbyte'::pg_catalog.regtype THEN
+			PERFORM pg_catalog.set_config('nls_length_semantics', 'byte', true);
+		ELSIF owner_type = 'sys.oravarcharchar'::pg_catalog.regtype THEN
+			PERFORM pg_catalog.set_config('nls_length_semantics', 'char', true);
+		ELSE
+			RAISE EXCEPTION 'cannot update procedure view %: unexpected owner type', view_oid::pg_catalog.regclass;
+		END IF;
+		view_definition := pg_catalog.pg_get_viewdef(view_oid, true);
+		union_position := pg_catalog.strpos(view_definition, E'\nUNION ALL\n');
+		IF union_position = 0 THEN
+			RAISE EXCEPTION 'cannot update procedure view %: unexpected definition', view_oid::pg_catalog.regclass;
+		END IF;
+		first_branch := pg_catalog.substr(view_definition, 1, union_position - 1);
+
+		IF pg_catalog.left(first_branch, pg_catalog.length(new_prefix)) = new_prefix
+		   AND pg_catalog.strpos(first_branch, 'JOIN pg_namespace n ON n.oid = p.pronamespace') > 0 THEN
+			CONTINUE;
+		END IF;
+
+		IF pg_catalog.left(first_branch, pg_catalog.length(old_prefix)) <> old_prefix
+		   OR pg_catalog.strpos(first_branch, 'FROM pg_proc p') = 0
+		   OR pg_catalog.strpos(first_branch, 'LEFT JOIN pg_trigger t ON p.oid = t.tgfoid') = 0 THEN
+			RAISE EXCEPTION 'cannot update procedure view %: unexpected definition', view_oid::pg_catalog.regclass;
+		END IF;
+
+		owner_position := pg_catalog.strpos(view_definition, old_owner);
+		view_definition := pg_catalog.substr(view_definition, 1, owner_position - 1)
+			|| new_owner
+			|| pg_catalog.substr(view_definition, owner_position + pg_catalog.length(old_owner));
+		SELECT pg_catalog.string_agg(pg_catalog.format('%I = %L', o.option_name, o.option_value), ', ')
+		INTO view_options
+		FROM pg_catalog.pg_class c
+		CROSS JOIN LATERAL pg_catalog.pg_options_to_table(c.reloptions) o
+		WHERE c.oid = view_oid;
+		EXECUTE pg_catalog.format('CREATE OR REPLACE VIEW %s%s AS %s',
+			view_oid::pg_catalog.regclass,
+			CASE WHEN view_options IS NULL THEN '' ELSE pg_catalog.format(' WITH (%s)', view_options) END,
+			view_definition);
+	END LOOP;
+	PERFORM pg_catalog.set_config('nls_length_semantics', old_length_semantics, true);
+	PERFORM pg_catalog.set_config('ivorysql.compatible_mode', old_compatible_mode, true);
+	PERFORM pg_catalog.set_config('search_path', old_search_path, true);
+END
+$$ LANGUAGE plpgsql;
+
 GRANT SELECT ON sys.all_sequences TO PUBLIC;
 
 CREATE OR REPLACE FUNCTION sys._ora_package_source(pkgname pg_catalog.name,
