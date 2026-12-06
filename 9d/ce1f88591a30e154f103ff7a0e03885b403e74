@@ -1,0 +1,26 @@
+src/oracle_test/regress/expected/invisible.out
+  s_38bdd25747b8df::t_2fab1fcde93738 282-310
+src/backend/commands/tablecmds.c
+  s_38bdd25747b8df::t_f65b572c76adf4 1157
+  s_38bdd25747b8df::t_640bdbac3c6fd4 1152-1156
+src/oracle_test/regress/sql/invisible.sql
+  s_38bdd25747b8df::t_d7f808b3841295 112
+  s_38bdd25747b8df::t_44cb6c61b05e5d 114-125
+  s_38bdd25747b8df::t_4c05461f6b276b 113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9dce1f88591a30e154f103ff7a0e03885b403e74",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
