@@ -801,6 +801,16 @@ DROP table t_regexp_like;
 /*
  * regexp_count
  */
+select sys.regexp_count('ABCabcabc', 'abc') as default_flags,
+       sys.regexp_count('ABCabcabc', 'abc', 1, 'g') as legacy_default,
+       sys.regexp_count('ABCabcabc', 'abc', 1, NULL) as null_flags,
+       sys.regexp_count('ABCabcabc', 'abc', 1, '') as empty_flags,
+       sys.regexp_count('ABCabcabc', 'abc', 1, 'ic') as case_sensitive,
+       sys.regexp_count('ABCabcabc', 'abc', 1, 'ci') as case_insensitive;
+select sys.regexp_count('ABCabcabc', 'abc', 1, 'ie');
+select sys.regexp_count('ABCabcabc'::text, 'abc'::text, 1, 'ie'::text);
+select sys.regexp_count('ABCabcabc', 'abc', 1, 'ig');
+select sys.regexp_count('ABCabcabc', 'abc', 1, 'e');
 --following test cases from Oracle.
 SELECT REGEXP_COUNT('123123123123123', '(12)3', 1, 'i') REGEXP_COUNT FROM DUAL;
 SELECT REGEXP_COUNT('123123123123', '123', 3, 'i') COUNT FROM DUAL;

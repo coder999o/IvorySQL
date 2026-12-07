@@ -937,10 +937,13 @@ ora_regexp_count(PG_FUNCTION_ARGS)
 
 		match_param = PG_GETARG_TEXT_PP(3);
 		paramstr = text_to_cstring(match_param);
-		if (paramstr && paramstr[0] != '\0')
+		/* The SQL declaration uses g as the default for omitted flags. */
+		if (strcmp(paramstr, "g") != 0)
 		{
-			if (paramstr[0] != 'x' && paramstr[0] != 'm' && paramstr[0] != 'i' && 
-				paramstr[0] != 'c' && paramstr[0] != 'n' && paramstr[0] != 'g')
+			char *p;
+
+			for (p = paramstr; *p != '\0'; p++)
+				if (strchr("xmicn", *p) == NULL)
 					ereport(ERROR,
 							 (errcode(ERRCODE_INVALID_PARAMETER_VALUE),
 								 errmsg("the 4th argument is illegal parameter for function. the parameter can be one of x, m, i, c, n.")));
