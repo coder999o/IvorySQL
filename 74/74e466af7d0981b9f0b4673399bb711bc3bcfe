@@ -1,0 +1,36 @@
+contrib/ivorysql_ora/expected/ora_ascii.out
+  s_38bdd25747b8df::t_aef9168445922d 38,44,50,59-94
+  s_38bdd25747b8df::t_cf32b9d8f29902 95
+contrib/ivorysql_ora/sql/ora_ascii.sql
+  s_38bdd25747b8df::t_4dd4bad57ecc5f 21-34
+contrib/ivorysql_ora/t/002_ascii_upgrade.pl
+  s_38bdd25747b8df::t_b11405cf723504 42-43,45-48,50,61-63
+  s_38bdd25747b8df::t_1ddeb08d23efa5 49
+  s_38bdd25747b8df::t_4fd43ac3794be1 65-68
+  s_38bdd25747b8df::t_30b2fa36311fb8 72-73
+  s_38bdd25747b8df::t_eacd959b6b3848 1-41,44,51-60,64,69-71,74-101,114-115
+  s_38bdd25747b8df::t_af6f767ab06243 102-113
+contrib/ivorysql_ora/src/builtin_functions/character_datatype_functions.c
+  s_38bdd25747b8df::t_4dd4bad57ecc5f 85,2636-2649,2651-2655
+  s_38bdd25747b8df::t_2e871d359fe11f 2650
+  s_38bdd25747b8df::t_977d520cc104b3 2656-2657
+contrib/ivorysql_ora/src/builtin_functions/builtin_functions--1.0--1.1.sql
+  s_38bdd25747b8df::t_6f04f3d4aac779 95
+  s_38bdd25747b8df::t_4dd4bad57ecc5f 96-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7474e466af7d0981b9f0b4673399bb711bc3bcfe",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
