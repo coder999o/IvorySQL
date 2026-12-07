@@ -82,6 +82,7 @@ PG_FUNCTION_INFO_V1(ora_asciistr);
 PG_FUNCTION_INFO_V1(ora_to_multi_byte);
 PG_FUNCTION_INFO_V1(ora_to_single_byte);
 PG_FUNCTION_INFO_V1(ora_ascii);
+PG_FUNCTION_INFO_V1(ora_ascii_varcharbyte);
 PG_FUNCTION_INFO_V1(ora_listagg_check);
 PG_FUNCTION_INFO_V1(ora_like_escape_noescape);
 PG_FUNCTION_INFO_V1(ora_like_escape);
@@ -2630,6 +2631,28 @@ ora_ascii(PG_FUNCTION_ARGS)
 	}
 
     PG_RETURN_INT32((unsigned char) str[0]);
+}
+
+/* Return the database-encoding value of the first VARCHAR2 BYTE character. */
+Datum
+ora_ascii_varcharbyte(PG_FUNCTION_ARGS)
+{
+	text	   *value = PG_GETARG_TEXT_PP(0);
+	const unsigned char *data = (const unsigned char *) VARDATA_ANY(value);
+	int			length = VARSIZE_ANY_EXHDR(value);
+	int			character_length;
+	int64		code = 0;
+	int			i;
+
+	if (length == 0)
+		PG_RETURN_NULL();
+
+	character_length = pg_mblen_with_len((const char *) data, length);
+	for (i = 0; i < character_length; i++)
+		code = (code << 8) | data[i];
+
+	PG_FREE_IF_COPY(value, 0);
+	PG_RETURN_DATUM(DirectFunctionCall1(int8_numeric, Int64GetDatum(code)));
 }
 
 

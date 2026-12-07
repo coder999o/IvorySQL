@@ -35,24 +35,61 @@ select ascii('xyz') from dual;
 select ascii(to_char('2026-01-01'::date,'DD-MON-YYYY HH24:MI:SS')) from dual;
  ascii 
 -------
-    48
+ 48
 (1 row)
 
 select ascii(to_char('2026-01-11 01:02:03.00'::timestamp,'DD-MON-YYYY HH24:MI:SS.FF6')) from dual;
  ascii 
 -------
-    49
+ 49
 (1 row)
 
 select ascii(to_char('2026-01-22 01:02:03.00 +01:00'::timestamptz,'DD-MON-YYYY HH24:MI:SS TZH:TZM')) from dual;
  ascii 
 -------
-    50
+ 50
 (1 row)
 
 select ascii('') is null from dual;
  ?column? 
 ----------
  t
+(1 row)
+
+-- VARCHAR2 BYTE uses the full database-encoding value of the first character.
+select ascii(v), sys.ascii(v), pg_typeof(sys.ascii(v))
+from (select 'A'::varchar2(10 byte) v) s;
+ ascii | ascii | pg_typeof 
+-------+-------+-----------
+ 65    | 65    | number
+(1 row)
+
+select ascii(v), sys.ascii(v)
+from (select 'Á'::varchar2(10 byte) v) s;
+ ascii | ascii 
+-------+-------
+ 50049 | 50049
+(1 row)
+
+select ascii(v), sys.ascii(v)
+from (select '€'::varchar2(10 byte) v) s;
+  ascii   |  ascii   
+----------+----------
+ 14844588 | 14844588
+(1 row)
+
+select ascii(v), sys.ascii(v)
+from (select '😂'::varchar2(10 byte) v) s;
+   ascii    |   ascii    
+------------+------------
+ 4036991106 | 4036991106
+(1 row)
+
+select sys.ascii('😂A'::varchar2(10 byte)),
+       sys.ascii(NULL::varchar2(10 byte)),
+       sys.ascii(''::varchar2(10 byte));
+   ascii    | ascii | ascii 
+------------+-------+-------
+ 4036991106 |       | 
 (1 row)
 

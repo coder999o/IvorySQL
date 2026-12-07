@@ -92,3 +92,12 @@ CREATE FUNCTION sys.lengthc(pg_catalog.int8)
 RETURNS pg_catalog.int4
 LANGUAGE SQL IMMUTABLE STRICT PARALLEL SAFE
 RETURN sys.lengthc($1::pg_catalog.text);
+
+/* Resolve VARCHAR2 BYTE directly and retain the full character code. */
+CREATE FUNCTION sys.ascii(sys.oravarcharbyte)
+RETURNS sys.number
+AS 'MODULE_PATHNAME', 'ora_ascii_varcharbyte'
+LANGUAGE C
+STRICT
+PARALLEL SAFE
+IMMUTABLE;
