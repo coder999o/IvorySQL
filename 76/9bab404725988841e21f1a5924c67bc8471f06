@@ -1,0 +1,29 @@
+contrib/ivorysql_ora/src/datatype/binary_double.c
+  s_38bdd25747b8df::t_c9776d35981dbf 381-382,396-407
+contrib/ivorysql_ora/expected/ora_binary_float.out
+  s_38bdd25747b8df::t_9cedeb9970302c 760-800
+contrib/ivorysql_ora/src/datatype/binary_float.c
+  s_38bdd25747b8df::t_a5c03751bc5129 730-731,737-748
+contrib/ivorysql_ora/t/003_binary_zero.pl
+  s_38bdd25747b8df::t_f73953f65eeb9c 56-80
+contrib/ivorysql_ora/src/datatype/datatype--1.0--1.1.sql
+  s_38bdd25747b8df::t_471ce3d8ac11de 91-131
+contrib/ivorysql_ora/sql/ora_binary_float.sql
+  s_38bdd25747b8df::t_72adb782981710 270-290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "769bab404725988841e21f1a5924c67bc8471f06",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
