@@ -1,0 +1,25 @@
+contrib/ivorysql_ora/src/sysview/sysview--1.0.sql
+  s_38bdd25747b8df::t_cc0106c70ed3a6 1139,1259-1266
+contrib/ivorysql_ora/sql/ora_sysview.sql
+  s_38bdd25747b8df::t_3ae929810782cc 350-388
+contrib/ivorysql_ora/src/sysview/sysview--1.0--1.1.sql
+  s_38bdd25747b8df::t_f9a53f3f460083 76,87-94,129-144,152-155
+contrib/ivorysql_ora/expected/ora_sysview.out
+  s_38bdd25747b8df::t_1446831075196a 641-694
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "90501d2345dd6fb08e0945a622474cc8f7c2c68c",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
