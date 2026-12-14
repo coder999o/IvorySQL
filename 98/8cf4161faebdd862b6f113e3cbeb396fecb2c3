@@ -1,0 +1,30 @@
+src/include/parser/parse_expr.h
+  s_38bdd25747b8df::t_a4eccf7d27ce89 22
+src/backend/parser/parse_expr.c
+  s_38bdd25747b8df::t_3de00156dff477 2067-2084,2188-2190
+src/backend/parser/parse_target.c
+  s_38bdd25747b8df::t_060e2d49a39603 30,61-62,1499-1510,2162-2211,2268-2271
+src/pl/plisql/src/sql/plisql_type_rowtype.sql
+  s_38bdd25747b8df::t_0bb26ae2ad694e 2735,2737,2739-2746
+  s_38bdd25747b8df::t_fcceed56e72b46 2726-2734,2736,2738,2747-2771,2777-2778
+src/pl/plisql/src/expected/plisql_type_rowtype.out
+  s_38bdd25747b8df::t_43773c56e6cb99 3686-3778,3789-3795
+src/backend/parser/analyze.c
+  s_38bdd25747b8df::t_d6ae8a48dc01ef 4331,4374-4382,4460-4461
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "988cf4161faebdd862b6f113e3cbeb396fecb2c3",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
