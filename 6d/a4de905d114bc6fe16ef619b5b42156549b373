@@ -1,0 +1,23 @@
+src/oracle_test/isolation/expected/sequence-scale.out
+  s_38bdd25747b8df::t_db239f0e6b3d7a 1-48
+src/oracle_test/isolation/specs/sequence-scale.spec
+  s_38bdd25747b8df::t_db239f0e6b3d7a 1-27
+src/oracle_test/isolation/isolation_schedule
+  s_38bdd25747b8df::t_db239f0e6b3d7a 96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6da4de905d114bc6fe16ef619b5b42156549b373",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
