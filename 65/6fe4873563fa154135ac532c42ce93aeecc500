@@ -1,0 +1,23 @@
+src/oracle_test/regress/sql/ora_psql.sql
+  s_38bdd25747b8df::t_85fc3c95693791 682-687,719-721
+src/bin/psql/psqlplusscan.l
+  s_38bdd25747b8df::t_5c3f673ac30459 262-263
+src/oracle_test/regress/expected/ora_psql.out
+  s_38bdd25747b8df::t_a0c166d795628c 1445-1450,1474-1476,1490,1492
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "656fe4873563fa154135ac532c42ce93aeecc500",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
