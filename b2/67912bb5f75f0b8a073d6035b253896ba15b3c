@@ -1,0 +1,307 @@
+README.md
+  s_38bdd25747b8df::t_34e904c82482bd 26,28-32,95
+README_CN.md
+  s_38bdd25747b8df::t_aee58ec8480d7d 30,32-36,42
+contrib/file_fdw/expected/ivy_file_fdw.out
+  s_38bdd25747b8df::t_8de2e73988351d 118-131,213-216,220-224,228-232,269-271,275-277,283-287,301-305,344-348,352-356,371-375,498-503,508-513,531-536
+contrib/file_fdw/sql/ivy_file_fdw.sql
+  s_38bdd25747b8df::t_508d7dbd3b87c5 99-108
+contrib/ivorysql_ora/.gitignore
+  s_38bdd25747b8df::t_ed37e046a522ba 2
+contrib/ivorysql_ora/Makefile
+  s_38bdd25747b8df::t_2148804c7d5210 21,50,80,85,88-91,101
+contrib/ivorysql_ora/expected/ora_binary_double.out
+  s_38bdd25747b8df::t_4d89329272bca4 136-137,139-142,147-148,150-152,156-158,162-163,165-166,170-171,173-174,178-179,181-183,187-188,190-192,198-202,208-212,218-222,230-232,237-239,245-252,258-265,271-278,346-348,364-366,377-384,388-389,391-394,402-403,405,407,409,417,438-439,441,443-445,462-463,465-468,489-492,517-522,546-549,564-567,601-603,607-609,615,621,628,634,685,691,697,769,775
+contrib/ivorysql_ora/expected/ora_binary_float.out
+  s_38bdd25747b8df::t_bb480c9ee3ce86 116-117,119-122,131-132,134-136,144-146,150-151,153-154,161-162,164-165,172-173,175-177,184-185,187-189,197-202,207-212,217-222,227-232,252-253,255-258,268-279,286-287,289,294-296,310-311,313-316,328-329,331-334,354-357,382-387,411-414,429-432,478,482-484,490,496,503,509,560,566,572,649,655,689-691,695-697,701-703
+contrib/ivorysql_ora/expected/ora_binary_float_format.out
+  s_38bdd25747b8df::t_b408b1d90fc2c1 1-239
+contrib/ivorysql_ora/expected/ora_character.out
+  s_38bdd25747b8df::t_b72f0132ed7f88 207-209,232-234,257-259,282-284,307-309,332-334,357-359
+contrib/ivorysql_ora/expected/ora_character_datatype_functions.out
+  s_38bdd25747b8df::t_8eb2cace7938e0 1441,2850,2856,2966-2968,2984-2986,3064,3070,3076
+contrib/ivorysql_ora/expected/ora_datetime_datatype_functions.out
+  s_38bdd25747b8df::t_4366cd15745ce1 2101-2140
+contrib/ivorysql_ora/expected/ora_like_char.out
+  s_38bdd25747b8df::t_880dee98564701 1-257
+contrib/ivorysql_ora/expected/ora_minmax.out
+  s_38bdd25747b8df::t_9a7498aba5e82e 1-260
+contrib/ivorysql_ora/expected/ora_nanvl.out
+  s_38bdd25747b8df::t_5c6041ae19a323 14-16,20-22,26-28,41-43,47-49,88-90,106-108,127-132,136-141,189-191,195-197,201-203,211-213,235,242-244,263-266
+contrib/ivorysql_ora/expected/ora_number.out
+  s_38bdd25747b8df::t_a1fcc31e93bf8a 669-671,703-704,707,728,1225,1322-1323,1360-1362
+contrib/ivorysql_ora/expected/ora_number_output.out
+  s_38bdd25747b8df::t_0ba24e70f7262d 1-220
+contrib/ivorysql_ora/expected/ora_raw_long.out
+  s_38bdd25747b8df::t_1d2368164eafb8 12-33
+contrib/ivorysql_ora/expected/ora_regexp_instr.out
+  s_38bdd25747b8df::t_3187925848c14c 1-141
+contrib/ivorysql_ora/expected/ora_regexp_like.out
+  s_38bdd25747b8df::t_7fb19a674737e8 1-178
+contrib/ivorysql_ora/expected/ora_replace.out
+  s_38bdd25747b8df::t_97c9f28e68949c 1-170
+contrib/ivorysql_ora/expected/ora_substr.out
+  s_38bdd25747b8df::t_ec24b37f6aad4a 81-109
+contrib/ivorysql_ora/expected/ora_sysview.out
+  s_38bdd25747b8df::t_ed56c9392505ab 16-116,597-760
+contrib/ivorysql_ora/expected/utl_match.out
+  s_38bdd25747b8df::t_3c69e81a91d4e2 490-492,719
+contrib/ivorysql_ora/ivorysql_ora.control
+  s_38bdd25747b8df::t_5eacacddf6cbee 3
+contrib/ivorysql_ora/ivorysql_ora_merge_sqls
+  s_38bdd25747b8df::t_50963c82552c9a 6
+contrib/ivorysql_ora/meson.build
+  s_38bdd25747b8df::t_b67a178a74ba3f 19,53-66
+contrib/ivorysql_ora/sql/ora_binary_float_format.sql
+  s_38bdd25747b8df::t_7506dcfc33783f 1-106
+contrib/ivorysql_ora/sql/ora_datetime_datatype_functions.sql
+  s_38bdd25747b8df::t_9feb9905db5b20 821-841
+contrib/ivorysql_ora/sql/ora_like_char.sql
+  s_38bdd25747b8df::t_07a61134518c1c 1-117
+contrib/ivorysql_ora/sql/ora_minmax.sql
+  s_38bdd25747b8df::t_b2c6f512dc578e 1-116
+contrib/ivorysql_ora/sql/ora_number_output.sql
+  s_38bdd25747b8df::t_510f5a56beaf60 1-85
+contrib/ivorysql_ora/sql/ora_raw_long.sql
+  s_38bdd25747b8df::t_a57d1cdf1f4ff7 9-20
+contrib/ivorysql_ora/sql/ora_regexp_instr.sql
+  s_38bdd25747b8df::t_cecc55ae1debfc 1-65
+contrib/ivorysql_ora/sql/ora_regexp_like.sql
+  s_38bdd25747b8df::t_c2fe22de365b3e 1-91
+contrib/ivorysql_ora/sql/ora_replace.sql
+  s_38bdd25747b8df::t_5264b9983eaca5 1-95
+contrib/ivorysql_ora/sql/ora_substr.sql
+  s_38bdd25747b8df::t_11f9fd7700b01b 37-54
+contrib/ivorysql_ora/sql/ora_sysview.sql
+  s_38bdd25747b8df::t_6a47bb5d80e855 8-58,324-432
+contrib/ivorysql_ora/src/builtin_functions/builtin_functions--1.0--1.1.sql
+  s_38bdd25747b8df::t_604f51e127e265 1-94
+contrib/ivorysql_ora/src/builtin_functions/character_datatype_functions.c
+  s_38bdd25747b8df::t_362807ddc8c051 834-835,840-843,846-847,849-850,852-855,857,860,864-871,873-883,886,890,1157,1165,1171-1174,1176,1180-1183,1186-1190,1192-1197,1199-1200,1202-1203,1206,1726,1742
+contrib/ivorysql_ora/src/datatype/binary_double.c
+  s_38bdd25747b8df::t_3294cfd7e2889b 42,51,55,293,296-299,302,306,310-320
+contrib/ivorysql_ora/src/datatype/binary_float.c
+  s_38bdd25747b8df::t_a42d8d24b784e6 42,51,55,579,582-586,589,593,597-607
+contrib/ivorysql_ora/src/datatype/common_datatypes.c
+  s_38bdd25747b8df::t_6c163d0e2bcff6 31-32,38-77
+contrib/ivorysql_ora/src/datatype/compatible_oracle_precedence.c
+  s_38bdd25747b8df::t_f5b276cf81bc96 106
+contrib/ivorysql_ora/src/datatype/datatype--1.0--1.1.sql
+  s_38bdd25747b8df::t_4258cd047b7663 1-90
+contrib/ivorysql_ora/src/datatype/number.c
+  s_38bdd25747b8df::t_3abf29b87d9371 1-38
+contrib/ivorysql_ora/src/datatype/oracharbyte.c
+  s_38bdd25747b8df::t_37bbdfe0a52f9f 332
+contrib/ivorysql_ora/src/datatype/oracharchar.c
+  s_38bdd25747b8df::t_9b95c262e3d604 385
+contrib/ivorysql_ora/src/datatype/raw_long.c
+  s_38bdd25747b8df::t_686b206d79d613 168,217
+contrib/ivorysql_ora/src/include/common_datatypes.h
+  s_38bdd25747b8df::t_36a1abac56eaba 35-36,59
+contrib/ivorysql_ora/src/sysview/dual--1.0--1.1.sql
+  s_38bdd25747b8df::t_beea307673dbe1 1-14
+contrib/ivorysql_ora/src/sysview/sysview--1.0--1.1.sql
+  s_38bdd25747b8df::t_a2a282e4d56e3a 1-194
+contrib/ora_btree_gin/expected/binary_double.out
+  s_38bdd25747b8df::t_133a91bbc7dd1f 39-40,43,45,56-57,60,62,73-74,77,79,90-91,94,96,107-108,111,113
+contrib/ora_btree_gin/expected/binary_float.out
+  s_38bdd25747b8df::t_08b41a14a1660e 39-40,43,45,56-57,60,62,73-74,77,79,90-91,94,96,107-108,111,113
+contrib/ora_btree_gin/expected/number.out
+  s_38bdd25747b8df::t_ba613a121173b0 216
+contrib/ora_btree_gist/expected/binary_double.out
+  s_38bdd25747b8df::t_3cff2a03be6d76 42-46,53-54,57,59,70-71,74,76,87-88,91,93,104-105,108,110,121-122,125,127,142,157,161-165
+contrib/ora_btree_gist/expected/binary_float.out
+  s_38bdd25747b8df::t_516c57116c530e 42-46,53-54,57,69-70,73,85-86,89,101-102,105,117-118,121,133-134,137,153,157-161
+contrib/ora_btree_gist/expected/number.out
+  s_38bdd25747b8df::t_a10440075a50d1 216
+contrib/postgres_fdw/expected/ivy_postgres_fdw.out
+  s_38bdd25747b8df::t_99c8c845b50303 2997-3008,3614-3620,3644-3646,3683-3685,3691-3692,3698,3726-3737,3895-3896,3902,4244-4245,4247-4248,4250,4327,4639-4643,4670-4672,4961-4968
+contrib/postgres_fdw/expected/ivy_postgres_fdw_1.out
+  s_38bdd25747b8df::t_27513a766b04b0 2921-2932,3414-3420,3444-3446,3483-3485,3491-3492,3498,3526-3537,3695-3696,3702,4048-4049,4051-4052,4054,4131,4443-4447,4474-4476,4765-4772
+contrib/postgres_fdw/sql/ivy_postgres_fdw.sql
+  s_38bdd25747b8df::t_07625cb0761d23 1035
+doc/src/sgml/ref/pg_dump.sgml
+  s_38bdd25747b8df::t_4dacec0a79e363 1513-1526
+src/backend/catalog/pg_proc.c
+  s_38bdd25747b8df::t_ff29b3fa5d08af 140,289-291,450,481-485,495,515
+src/backend/commands/packagecmds.c
+  s_38bdd25747b8df::t_55873589fa720d 79,375,394,413-415,535,728,1156
+src/backend/commands/tablecmds.c
+  s_38bdd25747b8df::t_6fbaf5c34da905 1136-1141,1143,1473-1474,1494-1508,7749-7753,8325
+src/backend/executor/execExpr.c
+  s_38bdd25747b8df::t_8fbd734b0d0165 2290-2292,2338-2348,2354-2370
+src/backend/executor/execExprInterp.c
+  s_38bdd25747b8df::t_9741ade2fb3864 3770-3773,3784,3786-3791,3793,3814,3816
+src/backend/optimizer/util/clauses.c
+  s_38bdd25747b8df::t_21e2a4591a4949 79,2549,2692,2719-2720,3826-3872,3971,4449-4451,4799-4803,5092-5093,5095,5098-5102,5105
+src/backend/oracle_parser/liboracle_parser.c
+  s_38bdd25747b8df::t_47f058df7553ad 139,323-357,483-495,703-712,1017
+src/backend/oracle_parser/ora_gram.y
+  s_38bdd25747b8df::t_454b290cca2f03 558,833,894,966,10270,10275,10791,10796,10802-10805,13765,14661-14663,14666-14670,14674,14685-14689,19465-19468,19470,19476-19494,19496-19498,22211,22937
+src/backend/oracle_parser/ora_gramparse.h
+  s_38bdd25747b8df::t_73a761472b4266 46-52,84
+src/backend/parser/parse_expr.c
+  s_38bdd25747b8df::t_58c11e30f8aa35 20,60,80-84,1216-1320,1404-1409,1416-1419,1877-1883,1962-1966,3227-3330,3337-3340,3343-3344,3354-3356,3365-3368
+src/backend/parser/parse_package.c
+  s_38bdd25747b8df::t_a7fec45a51552a 46,76,119,128
+src/backend/parser/parse_target.c
+  s_38bdd25747b8df::t_828a9e819cfba1 1935,1939
+src/backend/utils/adt/formatting.c
+  s_38bdd25747b8df::t_846c71d76f3d7b 531,1408,1416-1422,1435-1436,1448-1449,2722-2740,5487-5495,8136-8209,8216,8218,8220,8306,8410,8435,8505,8530,8618,8643,8732,8757,8846
+src/backend/utils/adt/regexp.c
+  s_38bdd25747b8df::t_9d3358e8d398c0 1687,1690,1704-1705,1742-1745,1754-1755,1778-1781
+src/backend/utils/adt/ruleutils.c
+  s_38bdd25747b8df::t_33db8d8f777521 4118-4119,11039,11043,11047-11054
+src/backend/utils/cache/lsyscache.c
+  s_38bdd25747b8df::t_5fe1ae8d70da40 2392-2397,2409,2420-2436,2440,2448
+src/backend/utils/fmgr/funcapi.c
+  s_38bdd25747b8df::t_9ca934f055722f 1399-1414,1421-1422,1425-1426
+src/backend/utils/mb/conversion_procs/gb18030_and_gbk/gb18030_and_gbk.c
+  s_38bdd25747b8df::t_4e4403ab2bb409 6
+src/bin/pg_dump/pg_dump.c
+  s_38bdd25747b8df::t_434faee5adbaf9 124,132,140,143,475,493,594,651-659,1021-1030,1431,7330,7379,7392,8374,8376-8414,20333
+src/bin/pg_dump/pg_dump.h
+  s_38bdd25747b8df::t_5addd73e161650 246
+src/bin/pg_dump/t/oracle/001_pg_dump_ora_specific.pl
+  s_38bdd25747b8df::t_27b66cf90e4084 419-512
+src/bin/pg_dump/t/oracle/003_rowid_index.pl
+  s_38bdd25747b8df::t_89d6b21678a4ca 1-103
+src/bin/psql/common.c
+  s_38bdd25747b8df::t_cc4afa6b11de03 856-871,890,2109,2137,3095,3242,3259
+src/bin/psql/describe.c
+  s_38bdd25747b8df::t_39ead788a500e9 1657-1658,2061-2066,2171-2175,2180-2181,2261,2346
+src/bin/psql/mainloop.c
+  s_38bdd25747b8df::t_fcc589e20ec249 548-561,648-661
+src/bin/psql/psqlplusparse.y
+  s_38bdd25747b8df::t_835a4e08ec45aa 56-57,67,89-126,493,499-500,502
+src/bin/psql/psqlplusscan.l
+  s_38bdd25747b8df::t_69d8e0fe301d03 39,45-46,48
+src/bin/psql/settings.h
+  s_38bdd25747b8df::t_51f6607f78c0b2 148
+src/fe_utils/print.c
+  s_38bdd25747b8df::t_386ecad922e27f 393-426,3778-3785,3795-3797,3835-3844
+src/include/fe_utils/print.h
+  s_38bdd25747b8df::t_9eca79c6267c59 226-228
+src/include/fe_utils/psqlscan_int.h
+  s_38bdd25747b8df::t_81043091e85b9d 86-89,178-183
+src/include/funcapi.h
+  s_38bdd25747b8df::t_f6798e2696df35 241-243
+src/include/nodes/parsenodes.h
+  s_38bdd25747b8df::t_3bcd762b969517 4822-4827,4834
+src/include/nodes/primnodes.h
+  s_38bdd25747b8df::t_3e1b66a0e4806c 1535-1538
+src/include/oracle_parser/ora_kwlist.h
+  s_38bdd25747b8df::t_3fa8419b291fea 356
+src/include/parser/parse_package.h
+  s_38bdd25747b8df::t_6cb34b578ef75b 71
+src/include/utils/packagecache.h
+  s_38bdd25747b8df::t_408a900e488acd 43-44
+src/interfaces/libpq/ivytest/expected/testlibpq_binary_double.out
+  s_38bdd25747b8df::t_35c9cf72af7b41 2-3
+src/interfaces/libpq/ivytest/expected/testlibpq_binary_float.out
+  s_38bdd25747b8df::t_0d9868de6777f6 2-3
+src/interfaces/libpq/ivytest/testlibpq.c
+  s_38bdd25747b8df::t_bb49efccf1e83a 114
+src/oracle_fe_utils/ora_psqlscan.l
+  s_38bdd25747b8df::t_bd74be0b474740 1473
+src/oracle_fe_utils/ora_string_utils.c
+  s_38bdd25747b8df::t_92801ccdb4ccc6 143
+src/oracle_test/regress/expected/create_aggregate.out
+  s_38bdd25747b8df::t_f07b1e1e6c058e 88,91,98
+src/oracle_test/regress/expected/float8.out
+  s_38bdd25747b8df::t_e54fde367e79a0 641
+src/oracle_test/regress/expected/generated_virtual.out
+  s_38bdd25747b8df::t_f52cf0bb1cf73d 1604
+src/oracle_test/regress/expected/invisible.out
+  s_38bdd25747b8df::t_d89170abcabbd2 13,134,136-138,141-159,286,288-309
+src/oracle_test/regress/expected/join.out
+  s_38bdd25747b8df::t_8b00bc2982400a 9013-9040,9044-9045,9049-9050,9054,9344,9482
+src/oracle_test/regress/expected/numeric.out
+  s_38bdd25747b8df::t_a9cd0a5dc486e0 2101,2103-2105,2127-2129,2265
+src/oracle_test/regress/expected/ora_force_view.out
+  s_38bdd25747b8df::t_7f99f280630cb6 324-363
+src/oracle_test/regress/expected/ora_listagg.out
+  s_38bdd25747b8df::t_a1d8d1f28a4040 4,136-156
+src/oracle_test/regress/expected/ora_package.out
+  s_38bdd25747b8df::t_0e7dfad44b6796 841-907
+src/oracle_test/regress/expected/ora_plisql.out
+  s_38bdd25747b8df::t_3c6b5c3700b8ad 1846-1937
+src/oracle_test/regress/expected/ora_psql.out
+  s_38bdd25747b8df::t_f011bb5ca29215 613-615,718-720,722-724,763-765,775-777,921-922,933-934,945-946,962-964,967-969
+src/oracle_test/regress/expected/ora_to_char_datetime.out
+  s_38bdd25747b8df::t_813be99fd62f6f 1-57
+src/oracle_test/regress/expected/ora_to_char_number.out
+  s_38bdd25747b8df::t_70a86eda72ff71 1-125
+src/oracle_test/regress/expected/partition_join.out
+  s_38bdd25747b8df::t_36626a1f662c0b 484-495,2158-2169
+src/oracle_test/regress/expected/predicate.out
+  s_38bdd25747b8df::t_0ba771e7ecb269 542-546
+src/oracle_test/regress/expected/returning.out
+  s_38bdd25747b8df::t_d2657cfebfee54 44
+src/oracle_test/regress/expected/rownum.out
+  s_38bdd25747b8df::t_f102cd2df7414a 767-771,1185-1191,1211-1224
+src/oracle_test/regress/expected/strings.out
+  s_38bdd25747b8df::t_27f8872570949c 891-892,900,989,995,1001,1007
+src/oracle_test/regress/expected/with_function.out
+  s_38bdd25747b8df::t_0a359c51495ba9 28-30,149-151,185-189
+src/oracle_test/regress/expected/with_function_1.out
+  s_38bdd25747b8df::t_3c65ed080418fe 28-30,149-151,185-189
+src/oracle_test/regress/parallel_schedule
+  s_38bdd25747b8df::t_81c65a865b9868 21-29
+src/oracle_test/regress/sql/create_aggregate.sql
+  s_38bdd25747b8df::t_4898e9da5b506c 105,108,117
+src/oracle_test/regress/sql/invisible.sql
+  s_38bdd25747b8df::t_69347e4eb5269f 57,59-64,119-131
+src/oracle_test/regress/sql/ora_force_view.sql
+  s_38bdd25747b8df::t_a84c80d97c36dd 139-163
+src/oracle_test/regress/sql/ora_listagg.sql
+  s_38bdd25747b8df::t_c06e9f1f403189 4,91-104
+src/oracle_test/regress/sql/ora_package.sql
+  s_38bdd25747b8df::t_690c6391a519f1 772-834
+src/oracle_test/regress/sql/ora_plisql.sql
+  s_38bdd25747b8df::t_ee99a24e270bf1 1498-1565,1567-1570
+src/oracle_test/regress/sql/ora_to_char_datetime.sql
+  s_38bdd25747b8df::t_5dd3ff1e6e22bd 1-32
+src/oracle_test/regress/sql/ora_to_char_number.sql
+  s_38bdd25747b8df::t_44cc4acaa232ed 1-81
+src/pl/plisql/src/expected/plisql_out_parameter.out
+  s_38bdd25747b8df::t_eeb7e8644d8b2a 889-892,922-925,1047,1052,1100,1105
+src/pl/plisql/src/expected/plisql_type_rowtype.out
+  s_38bdd25747b8df::t_5339597ce8d574 2449-2478
+src/pl/plisql/src/pl_comp.c
+  s_38bdd25747b8df::t_e1b1e045df2587 649,717,1169-1170,4063,4065
+src/pl/plisql/src/pl_exec.c
+  s_38bdd25747b8df::t_d5cee71617bcc5 417-418,748,3318-3319,3608,3610,4674-4676,4727-4728,4730,4896-4900,5209,5247,5328,5331,5358-5408,8398-8402
+src/pl/plisql/src/pl_gram.y
+  s_38bdd25747b8df::t_a46be805641753 98-100,450,936-942,3742-3760
+src/pl/plisql/src/pl_package.c
+  s_38bdd25747b8df::t_dd190717abc0c3 109,563,577,579,587,589,666,683,685,693,695,818,1053,1342,1685,1690,1852,2184,2417,2578,2625,2753,2783,2810,2985,3071,3123,3158,3253,3316
+src/pl/plisql/src/pl_package.h
+  s_38bdd25747b8df::t_3cf046702aa8ae 42,54-55
+src/pl/plisql/src/pl_scanner.c
+  s_38bdd25747b8df::t_9acf91e309a70f 177,224,416-419,507-548
+src/pl/plisql/src/pl_subproc_function.c
+  s_38bdd25747b8df::t_2ccedd92d40c03 450,499,990,1022,2809
+src/pl/plisql/src/pl_subproc_function.h
+  s_38bdd25747b8df::t_62af7e377bdbe9 149,151
+src/pl/plisql/src/sql/plisql_type_rowtype.sql
+  s_38bdd25747b8df::t_d27e6ae67346d8 1945-1964
+src/test/regress/ora_pg_regress.c
+  s_38bdd25747b8df::t_491287e06d9df4 698
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b267912bb5f75f0b8a073d6035b253896ba15b3c",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
