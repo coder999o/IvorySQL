@@ -1,0 +1,25 @@
+contrib/ivorysql_ora/UPGRADING.md
+  s_38bdd25747b8df::t_bb54d5440f7ea4 1-27
+contrib/ivorysql_ora/src/datatype/datatype--1.0--1.1.sql
+  s_38bdd25747b8df::t_206a5fa2cbad87 92-96
+contrib/ivorysql_ora/src/datatype/oracharchar.c
+  s_38bdd25747b8df::t_e529fc1ecc872e 385-386
+contrib/ivorysql_ora/t/002_char_padding_upgrade.pl
+  s_38bdd25747b8df::t_47e01c88050111 1-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b33b591a8b31f71cf9241ff58d7bdd799b283147",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
