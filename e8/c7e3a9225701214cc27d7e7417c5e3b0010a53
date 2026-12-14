@@ -1,0 +1,21 @@
+contrib/ivorysql_ora/src/sysview/sysview--1.0--1.1.sql
+  s_38bdd25747b8df::t_8fd1c026cfb072 46,49-52,63-68,73-96,98-100,108-110,112-127
+contrib/ivorysql_ora/t/004_arguments_upgrade.pl
+  s_38bdd25747b8df::t_07c106cfc1482d 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e8c7e3a9225701214cc27d7e7417c5e3b0010a53",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
