@@ -1,0 +1,32 @@
+contrib/ivorysql_ora/sql/ora_arguments.sql
+  s_38bdd25747b8df::t_54760bf8c6ec66 58-97
+contrib/ivorysql_ora/src/sysview/sysview_arguments.sql
+  s_38bdd25747b8df::t_873dbb6f990a86 185-188,202,242-246,249-254
+  s_38bdd25747b8df::t_747f91ddb922b9 247-248
+contrib/ivorysql_ora/src/sysview/sysview--1.0.sql
+  s_38bdd25747b8df::t_747f91ddb922b9 658-659
+  s_38bdd25747b8df::t_873dbb6f990a86 596-599,613,653-657,660-665
+contrib/ivorysql_ora/src/sysview/sysview--1.0--1.1.sql
+  s_38bdd25747b8df::t_5767a8cf5c3903 59-61,102,157-206
+  s_38bdd25747b8df::t_89f374a1f5ab00 207
+contrib/ivorysql_ora/expected/ora_arguments.out
+  s_38bdd25747b8df::t_ab1f96e11062c4 99-161
+contrib/ivorysql_ora/t/004_arguments_upgrade.pl
+  s_38bdd25747b8df::t_ab1f96e11062c4 51-54,63-65,70-71,108-115,121-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ff28ece4cd546e61cbc4ee29de2ac20b6de159a1",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
