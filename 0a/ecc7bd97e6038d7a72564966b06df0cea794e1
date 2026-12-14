@@ -1,0 +1,23 @@
+src/backend/parser/parse_target.c
+  s_38bdd25747b8df::t_98d7e826adea18 60-61,1476-1490,2215-2224
+src/pl/plisql/src/expected/plisql_type_rowtype.out
+  s_38bdd25747b8df::t_522c1360cb3427 3554-3591,3596-3617
+src/pl/plisql/src/sql/plisql_type_rowtype.sql
+  s_38bdd25747b8df::t_9ceb5f52a113a3 2664-2680,2685-2695
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0aecc7bd97e6038d7a72564966b06df0cea794e1",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
