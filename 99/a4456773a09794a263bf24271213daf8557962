@@ -1,0 +1,27 @@
+src/oracle_test/regress/expected/sequence.out
+  s_38bdd25747b8df::t_cf9144c0b8d29e 9-10,1249-1254,1274-1279,1308-1313,1407-1412,1431-1479
+src/oracle_test/regress/sql/sequence.sql
+  s_38bdd25747b8df::t_886267a595a831 8,600,605,615,656,663-688
+src/oracle_test/isolation/expected/sequence-scale.out
+  s_38bdd25747b8df::t_3ee30e05d5b29e 71-112
+src/backend/commands/sequence.c
+  s_38bdd25747b8df::t_bf678a0d9389b6 77,79,638-650,706,710-711,721,726,750-753,839,953,1080,1092,1104-1105,1118-1122,2153
+src/oracle_test/isolation/specs/sequence-scale.spec
+  s_38bdd25747b8df::t_2811aa62b7c1b8 7-10,15,19,27-29,31-32,38-39,47-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "99a4456773a09794a263bf24271213daf8557962",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
