@@ -1,0 +1,51 @@
+contrib/ivorysql_ora/Makefile
+  s_38bdd25747b8df::t_e71268c412b91b 50-51
+contrib/ivorysql_ora/expected/ora_number.out
+  s_38bdd25747b8df::t_2fc1d3752d253d 1947-2048
+contrib/ivorysql_ora/ivorysql_ora.control
+  s_38bdd25747b8df::t_c4ae352a3ea50e 3
+contrib/ivorysql_ora/meson.build
+  s_38bdd25747b8df::t_15a503203c6861 60
+contrib/ivorysql_ora/sql/ora_number.sql
+  s_38bdd25747b8df::t_387bc1ad540f3f 1005-1054
+contrib/ivorysql_ora/src/builtin_functions/builtin_functions--1.2--1.3.sql
+  s_38bdd25747b8df::t_20cba56f9da291 1-30
+contrib/ivorysql_ora/src/builtin_functions/numeric_datatype_functions.c
+  s_38bdd25747b8df::t_f175d3a8256cca 34-37,50,58,93,110,122,172,401-462
+contrib/ivorysql_ora/src/datatype/binary_double.c
+  s_38bdd25747b8df::t_a0e81028633a3f 77-90
+contrib/ivorysql_ora/src/datatype/binary_float.c
+  s_38bdd25747b8df::t_864da0c2411c72 417,495,540,546,558
+src/backend/optimizer/util/clauses.c
+  s_38bdd25747b8df::t_cdf87f195def99 29,80,2726-2764,3941-3948,3955-3957,3960
+src/backend/oracle_parser/ora_gram.y
+  s_c4a79ab8d1ecb0::t_407ab6b7cb7586 190-191,19526-19529,23846-23900
+src/backend/utils/adt/formatting.c
+  s_38bdd25747b8df::t_fd40431870d2f5 1129,6877,7053,7055-7075,7098-7099,7103-7104,7114,7124,7138,7161,7169,7197,7215,7465-7473,7484,7493-7496,7603,7610,7633,7638,7671-7674
+src/include/utils/formatting.h
+  s_38bdd25747b8df::t_8efcd0844bf32e 102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "17f324f7951f6f0a2709e4a1f262214b0cc24a98",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    },
+    "s_c4a79ab8d1ecb0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22611-8c56-7e12-ab03-b8b3e86a5cfa",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
