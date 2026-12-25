@@ -1,0 +1,27 @@
+src/backend/oracle_parser/ora_scan.l
+  s_38bdd25747b8df::t_3758c6067e2777 42,1390-1407,1414-1415,1417-1419,1423-1426,1593
+src/include/oracle_parser/ora_scanner.h
+  s_38bdd25747b8df::t_2aefa65bb556a6 120
+src/oracle_test/regress/expected/ora_psql.out
+  s_38bdd25747b8df::t_133ced56f8b73e 1608-1635
+src/oracle_test/regress/sql/ora_psql.sql
+  s_38bdd25747b8df::t_b20a838cf2cfe8 816-833
+src/pl/plisql/src/Makefile
+  s_38bdd25747b8df::t_e77fabbdb0d419 52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "175fd6a8c0876430c8f1568dfab573ef3785c5f9",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
