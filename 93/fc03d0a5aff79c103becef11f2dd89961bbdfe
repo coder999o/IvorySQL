@@ -1,0 +1,25 @@
+contrib/ivorysql_ora/t/001_dbms_scheduler.pl
+  s_38bdd25747b8df::t_4a17384a625211 57-85
+contrib/ivorysql_ora/expected/dbms_scheduler.out
+  s_38bdd25747b8df::t_0aadf126443e60 125-210,310-329
+contrib/ivorysql_ora/sql/dbms_scheduler.sql
+  s_38bdd25747b8df::t_e3430bd31050ad 69-107,156-165
+contrib/ivorysql_ora/src/builtin_packages/dbms_scheduler/scheduler_calendar.c
+  s_38bdd25747b8df::t_795b9f0b539af9 23,86-88,271-280,490-498,579-610,655,764-769,789-790,827-829,869-898,991,1040,1059,1062,1123,1145,1149-1150,1171-1174,1176,1211-1236,1238
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "93fc03d0a5aff79c103becef11f2dd89961bbdfe",
+  "prompts": {},
+  "sessions": {
+    "s_38bdd25747b8df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a225f3-41e6-7120-83c8-12ec0ae49e05",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "coder999o <soft_99@126.com>"
+    }
+  }
+}
